@@ -1,4 +1,4 @@
-# 📘 Informe Técnico de Análisis de Red — Laboratorio Boogeyman 1 (Tarea 4: Network)
+# 📘 Informe Laboratorio Boogeyman 1 (Trafico de Red)
 
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-SOC_Level_1-0969DA?style=for-the-badge)
 ![Laboratorio](https://img.shields.io/badge/Laboratorio-Boogeyman_1-1A7F37?style=for-the-badge)
