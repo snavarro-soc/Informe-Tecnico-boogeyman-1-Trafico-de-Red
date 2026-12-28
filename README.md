@@ -10,8 +10,7 @@
 **Herramientas utilizadas:** Wireshark (GUI), `tshark`, `xxd`, KeePassXC / KeePass2  
 
 > [!NOTE]
-> **Sobre el enfoque de este repositorio:** Esta bitácora documenta mi **metodología personal en primera persona** para resolver la **Tarea 4 (Network / Análisis de Tráfico de Red)** del laboratorio *Boogeyman 1*. No busca ser solo una lista de respuestas, sino una guía práctica y un recordatorio técnico para replicar el proceso completo poniendo foco en el **razonamiento del analista** detrás de cada pregunta, filtro y comando.
-
+> **Sobre el enfoque de este repositorio:** Bitácora de cómo resolví la Tarea 4 de Boogeyman 1 en TryHackMe. Incluye los filtros, comandos, resultados y el razonamiento detrás de cada paso para replicar el flujo en casos de exfiltración DNS
 ---
 
 ## 🔹 Tabla de contenidos
