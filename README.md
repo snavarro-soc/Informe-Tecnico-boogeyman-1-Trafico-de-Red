@@ -10,7 +10,7 @@
 **Herramientas utilizadas:** Wireshark (GUI), `tshark`, `xxd`, KeePassXC / KeePass2  
 
 > [!NOTE]
-> **Sobre el enfoque de este repositorio:** Bitácora de cómo resolví la Tarea 4 de Boogeyman 1 en TryHackMe. Incluye los filtros, comandos, resultados y el razonamiento detrás de cada paso para replicar el flujo en casos de exfiltración DNS
+> **Sobre el enfoque de este repositorio:** Bitácora de cómo resolví las preguntas del laboratorio Boogeyman 1 en TryHackMe. Incluye los filtros, comandos, resultados y el razonamiento detrás de cada paso para replicar el flujo en casos de exfiltración DNS
 ---
 
 ## 🔹 Tabla de contenidos
