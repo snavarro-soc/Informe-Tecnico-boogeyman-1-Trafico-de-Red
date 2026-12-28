@@ -1,5 +1,3 @@
-# Informe Técnico de Análisis de Red — Laboratorio Boogeyman 1 (Tarea 4: Network)
-Metodología y bitácora personal en primera persona para resolver el Laboratorio Boogeyman 1 — Tarea 4 (Network / Análisis de Tráfico de Red) en TryHackMe. Incluye preguntas en español, comandos y filtros destacados, flujo Wireshark/Linux/KeePass y el razonamiento del analista detrás de cada hallazgo.
 # 📘 Informe Técnico de Análisis de Red — Laboratorio Boogeyman 1 (Tarea 4: Network)
 
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-SOC_Level_1-0969DA?style=for-the-badge)
